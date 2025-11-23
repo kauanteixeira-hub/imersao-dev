@@ -1,0 +1,423 @@
+[
+  {
+    "name": "JavaScript",
+    "description": "Linguagem de programação fundamental para a web. É a base do desenvolvimento front-end e, com o Node.js, tornou-se dominante também no back-end",
+    "year": "1995",
+    "official_link": "https://developer.mozilla.org/pt-BR/docs/Web/JavaScript",
+    "tags": [
+      "linguagem de programação",
+      "front-end",
+      "back-end",
+      "web"
+    ]
+  },
+  {
+    "name": "Python",
+    "description": "Linguagem de programação de alto nível, conhecida por sua simplicidade e legibilidade. Amplamente usada em ciência de dados, automação, desenvolvimento web e inteligência artificial.",
+    "year": "1991",
+    "official_link": "https://www.python.org/",
+    "tags": [
+      "linguagem de programação",
+      "inteligência artificial",
+      "data science",
+      "web",
+      "automação"
+    ]
+  },
+  {
+    "name": "Java",
+    "description": "Linguagem de programação orientada a objetos, amplamente usada no desenvolvimento de aplicações empresariais e aplicativos móveis Android.",
+    "year": "1995",
+    "official_link": "https://www.oracle.com/java/",
+    "tags": [
+      "linguagem de programação",
+      "back-end",
+      "desenvolvimento móvel",
+      "Android"
+    ]
+  },
+  {
+    "name": "C",
+    "description": "Uma das linguagens mais antigas e fundamentais, conhecida por sua performance e controle direto sobre o hardware. Usada principalmente em sistemas operacionais e software embutido.",
+    "year": "1972",
+    "official_link": "https://en.wikipedia.org/wiki/C_(programming_language)",
+    "tags": [
+      "linguagem de programação",
+      "sistemas operacionais",
+      "software embutido",
+      "baixo nível"
+    ]
+  },
+  {
+    "name": "Ruby",
+    "description": "Linguagem de programação dinâmica e de alto nível, famosa pela sua simplicidade e produtividade. Usada principalmente no desenvolvimento web com o framework Ruby on Rails.",
+    "year": "1995",
+    "official_link": "https://www.ruby-lang.org/pt/",
+    "tags": [
+      "linguagem de programação",
+      "web",
+      "Ruby on Rails",
+      "back-end"
+    ]
+  },
+  {
+    "name": "C++",
+    "description": "Linguagem de programação que é uma extensão do C, adicionando recursos de programação orientada a objetos. Usada em sistemas de software de alta performance, jogos e aplicações de baixo nível.",
+    "year": "1985",
+    "official_link": "https://isocpp.org/",
+    "tags": [
+      "linguagem de programação",
+      "desenvolvimento de jogos",
+      "baixo nível",
+      "sistemas de alto desempenho"
+    ]
+  },
+  {
+    "name": "Go (Golang)",
+    "description": "Linguagem de programação desenvolvida pelo Google, projetada para ser simples, eficiente e com suporte nativo para concorrência. Usada para sistemas distribuídos e aplicações em cloud.",
+    "year": "2009",
+    "official_link": "https://golang.org/",
+    "tags": [
+      "linguagem de programação",
+      "concorrência",
+      "cloud",
+      "back-end"
+    ]
+  },
+  {
+    "name": "Swift",
+    "description": "Linguagem de programação desenvolvida pela Apple para o desenvolvimento de aplicativos para iOS, macOS, watchOS e tvOS. Conhecida por sua segurança e facilidade de uso.",
+    "year": "2014",
+    "official_link": "https://swift.org/",
+    "tags": [
+      "linguagem de programação",
+      "desenvolvimento móvel",
+      "iOS",
+      "Apple"
+    ]
+  },
+  {
+    "name": "PHP",
+    "description": "Linguagem de programação usada principalmente no desenvolvimento de sites dinâmicos e sistemas web. Muito popular em plataformas como WordPress.",
+    "year": "1994",
+    "official_link": "https://www.php.net/",
+    "tags": [
+      "linguagem de programação",
+      "web",
+      "back-end",
+      "WordPress"
+    ]
+  },
+  {
+    "name": "Rust",
+    "description": "Linguagem de programação focada em segurança e performance. Usada em sistemas de software, aplicações concorrentes e para substituir C++ em áreas de alto desempenho.",
+    "year": "2010",
+    "official_link": "https://www.rust-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "sistemas",
+      "concorrência",
+      "segurança"
+    ]
+  },
+  {
+    "name": "TypeScript",
+    "description": "Um superset tipado estaticamente de JavaScript que compila para JavaScript puro. Melhora a manutenibilidade do código em aplicações grandes.",
+    "year": "2012",
+    "official_link": "https://www.typescriptlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "frontend",
+      "backend",
+      "tipagem estática"
+    ]
+  },
+  {
+    "name": "Kotlin",
+    "description": "Linguagem de programação moderna e pragmática que roda na JVM e é a linguagem preferida para desenvolvimento Android.",
+    "year": "2011",
+    "official_link": "https://kotlinlang.org/",
+    "tags": [
+      "linguagem de programação",
+      "jvm",
+      "mobile",
+      "backend"
+    ]
+  },
+  {
+    "name": "React",
+    "description": "Biblioteca JavaScript declarativa, eficiente e flexível para a construção de interfaces de usuário (UI).",
+    "year": "2013",
+    "official_link": "https://reactjs.org/",
+    "tags": [
+      "biblioteca",
+      "frontend",
+      "interface de usuário",
+      "componentes"
+    ]
+  },
+  {
+    "name": "Docker",
+    "description": "Plataforma para desenvolver, enviar e executar aplicações dentro de contêineres isolados, garantindo consistência entre ambientes.",
+    "year": "2013",
+    "official_link": "https://www.docker.com/",
+    "tags": [
+      "devops",
+      "containerização",
+      "ferramenta",
+      "cloud computing"
+    ]
+  },
+  {
+    "name": "Kubernetes",
+    "description": "Sistema open-source para automatizar a implantação, escalonamento e gerenciamento de aplicações em contêineres.",
+    "year": "2014",
+    "official_link": "https://kubernetes.io/",
+    "tags": [
+      "orquestração",
+      "devops",
+      "cloud",
+      "ferramenta"
+    ]
+  },
+  {
+    "name": "PostgreSQL",
+    "description": "Sistema de gerenciamento de banco de dados objeto-relacional open-source, conhecido por sua robustez e conformidade com padrões SQL.",
+    "year": "1996",
+    "official_link": "https://www.postgresql.org/",
+    "tags": [
+      "banco de dados",
+      "sql",
+      "relacional",
+      "armazenamento de dados"
+    ]
+  },
+  {
+    "name": "MongoDB",
+    "description": "Banco de dados NoSQL orientado a documentos que oferece alta disponibilidade e escalabilidade horizontal.",
+    "year": "2009",
+    "official_link": "https://www.mongodb.com/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "documentos",
+      "escalabilidade"
+    ]
+  },
+  {
+    "name": "Vue.js",
+    "description": "Framework progressivo para construção de interfaces de usuário, conhecido por sua curva de aprendizado suave e integração flexível.",
+    "year": "2014",
+    "official_link": "https://vuejs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "interface de usuário",
+      "reatividade"
+    ]
+  },
+  {
+    "name": "Node.js",
+    "description": "Ambiente de tempo de execução JavaScript open-source e multi-plataforma para construir aplicações de rede escaláveis no lado do servidor.",
+    "year": "2009",
+    "official_link": "https://nodejs.org/",
+    "tags": [
+      "runtime",
+      "backend",
+      "servidor",
+      "assíncrono"
+    ]
+  },
+  {
+    "name": "Terraform",
+    "description": "Ferramenta de Infraestrutura como Código (IaC) que permite provisionar e gerenciar infraestruturas de nuvem usando código declarativo.",
+    "year": "2014",
+    "official_link": "https://www.terraform.io/",
+    "tags": [
+      "devops",
+      "iac",
+      "cloud",
+      "automação"
+    ]
+  },
+  {
+    "name": "Next.js",
+    "description": "Framework de React que facilita o desenvolvimento de aplicações frontend completas com renderização do lado do servidor (SSR) e geração de sites estáticos (SSG).",
+    "year": "2016",
+    "official_link": "https://nextjs.org/",
+    "tags": [
+      "framework",
+      "frontend",
+      "ssr",
+      "react"
+    ]
+  },
+  {
+    "name": "Svelte",
+    "description": "Um compilador de frontend que transforma código declarativo em código DOM de alta performance em tempo de compilação, eliminando a sobrecarga do runtime.",
+    "year": "2016",
+    "official_link": "https://svelte.dev/",
+    "tags": [
+      "framework",
+      "frontend",
+      "compilador",
+      "performance"
+    ]
+  },
+  {
+    "name": "Elixir",
+    "description": "Linguagem funcional e concorrente construída sobre a máquina virtual Erlang (BEAM), ideal para sistemas distribuídos e de alta disponibilidade.",
+    "year": "2011",
+    "official_link": "https://elixir-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "backend",
+      "funcional",
+      "concorrência"
+    ]
+  },
+  {
+    "name": "Redis",
+    "description": "Um armazenamento de estrutura de dados em memória, usado como banco de dados, cache e intermediário de mensagens.",
+    "year": "2009",
+    "official_link": "https://redis.io/",
+    "tags": [
+      "banco de dados",
+      "cache",
+      "nosql",
+      "mensageria"
+    ]
+  },
+  {
+    "name": "Angular",
+    "description": "Framework de desenvolvimento de aplicações web mobile e desktop mantido pelo Google, focado em escalabilidade e arquitetura MVVM.",
+    "year": "2016",
+    "official_link": "https://angular.io/",
+    "tags": [
+      "framework",
+      "frontend",
+      "typescript",
+      "google"
+    ]
+  },
+  {
+    "name": "AWS Lambda",
+    "description": "Serviço de computação serverless da Amazon Web Services que executa código em resposta a eventos sem provisionar ou gerenciar servidores.",
+    "year": "2014",
+    "official_link": "https://aws.amazon.com/lambda/",
+    "tags": [
+      "cloud computing",
+      "serverless",
+      "aws",
+      "função"
+    ]
+  },
+  {
+    "name": "NestJS",
+    "description": "Framework progressivo Node.js para construir aplicações backend escaláveis e eficientes, usando e suportando TypeScript de forma nativa.",
+    "year": "2017",
+    "official_link": "https://nestjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "typescript",
+      "node.js"
+    ]
+  },
+  {
+    "name": "Git",
+    "description": "Sistema de controle de versão distribuído projetado para lidar com tudo, desde projetos pequenos a muito grandes, com velocidade e eficiência.",
+    "year": "2005",
+    "official_link": "https://git-scm.com/",
+    "tags": [
+      "ferramenta",
+      "controle de versão",
+      "devops",
+      "colaboração"
+    ]
+  },
+  {
+    "name": "Scrum",
+    "description": "Framework ágil para desenvolvimento de produtos complexos, focando em entregas iterativas e incrementais e auto-organização de equipes.",
+    "year": "1995",
+    "official_link": "https://www.scrum.org/",
+    "tags": [
+      "metodologia",
+      "ágil",
+      "gerenciamento de projetos",
+      "framework"
+    ]
+  },
+  {
+    "name": "Jenkins",
+    "description": "Servidor de automação open source focado em Continuous Integration (CI) e Continuous Delivery (CD) para automatizar o ciclo de vida de software.",
+    "year": "2011",
+    "official_link": "https://www.jenkins.io/",
+    "tags": [
+      "devops",
+      "ci/cd",
+      "automação",
+      "ferramenta"
+    ]
+  },
+  {
+    "name": "Scala",
+    "description": "Linguagem de programação que combina paradigmas orientados a objetos e funcionais, rodando na Java Virtual Machine (JVM).",
+    "year": "2004",
+    "official_link": "https://www.scala-lang.org/",
+    "tags": [
+      "linguagem de programação",
+      "jvm",
+      "funcional",
+      "big data"
+    ]
+  },
+  {
+    "name": "Express.js",
+    "description": "Framework web minimalista e flexível para Node.js, amplamente utilizado para construir APIs e aplicações web de forma rápida.",
+    "year": "2010",
+    "official_link": "https://expressjs.com/",
+    "tags": [
+      "framework",
+      "backend",
+      "node.js",
+      "api"
+    ]
+  },
+  {
+    "name": "Haskell",
+    "description": "Linguagem de programação puramente funcional, de propósito geral e com tipagem estática forte, conhecida por sua elegância matemática.",
+    "year": "1990",
+    "official_link": "https://www.haskell.org/",
+    "tags": [
+      "linguagem de programação",
+      "funcional",
+      "academia",
+      "tipagem estática"
+    ]
+  },
+  {
+    "name": "Cassandra",
+    "description": "Banco de dados NoSQL distribuído e altamente escalável, projetado para lidar com grandes volumes de dados em vários servidores com alta disponibilidade.",
+    "year": "2008",
+    "official_link": "https://cassandra.apache.org/",
+    "tags": [
+      "banco de dados",
+      "nosql",
+      "distribuído",
+      "big data"
+    ]
+  },
+  {
+    "name": "Flutter",
+    "description": "Kit de desenvolvimento de UI do Google para a criação de aplicações nativamente compiladas para mobile, web e desktop a partir de uma única base de código.",
+    "year": "2017",
+    "official_link": "https://flutter.dev/",
+    "tags": [
+      "framework",
+      "mobile",
+      "ui",
+      "multiplataforma"
+    ]
+  }
+]
